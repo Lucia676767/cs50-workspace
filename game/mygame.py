@@ -1,13 +1,11 @@
 import pgzrun
 
-alien = Actor('alien')
-alien.pos = 100, 56
 
-WIDTH = 500
-HEIGHT = alien.height + 20
+WIDTH = 800
+HEIGHT = 600
 
 def draw():
     screen.clear()
-    alien.draw()
-    
+    screen.draw.circle((400, 300), 30, 'white')
+
 pgzrun.go()
