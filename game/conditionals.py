@@ -21,10 +21,12 @@ def update():
         alien.y -=2
     if keyboard.down:
         alien.y +=2
-    if alien.x > WIDTH:
+    if alien.x <= WIDTH:
+        if keyboard.right:
+            alien.x += 2
         # then...
         # stop_moving
-        
+
 
 
     # Get started:
