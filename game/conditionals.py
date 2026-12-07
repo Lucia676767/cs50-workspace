@@ -22,8 +22,9 @@ def update():
     if keyboard.down:
         alien.y +=2
     if alien.x > WIDTH:
-    # then...
-        stop_moving
+        # then...
+        # stop_moving
+        
 
 
     # Get started:
