@@ -14,7 +14,7 @@ def draw():
 
 def update():
     if keyboard.right:
-        alien.x += alien.x+20
+        alien.x += 2
     # Get started:
     # Add controls so the alien can move in all 4 directions
 
