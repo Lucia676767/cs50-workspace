@@ -21,9 +21,11 @@ def update():
         alien.y -=2
     if keyboard.down:
         alien.y +=2
-    if alien's x > WIDTH:
+    if alien.x > WIDTH:
     # then...
-        stop moving
+        stop_moving
+
+
     # Get started:
     # Add controls so the alien can move in all 4 directions
 
