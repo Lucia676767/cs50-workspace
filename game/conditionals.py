@@ -28,7 +28,8 @@ def update():
     move_alien()
     move_ball()
     if alien.colliderect(ball):
-        
+        sounds.eep.play()
+        alien.image = 'alien_hurt'
 
 def draw():
     screen.fill("white")
