@@ -1,4 +1,5 @@
 import pgzrun
+import random
 
 WIDTH = 800
 HEIGHT = 600
@@ -13,7 +14,7 @@ ball.vy=BALLSPEED
 
 def move_ball():
     if ball.x > WIDTH:
-        ball.vx = -BALLSPEED
+        ball.vx = -BALLSPEED -(random)
     if ball.x < 0:
         ball.vx = BALLSPEED
     if ball.y > HEIGHT:
