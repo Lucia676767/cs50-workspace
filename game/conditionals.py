@@ -27,6 +27,8 @@ def move_ball():
 def update():
     move_alien()
     move_ball()
+    if alien.colliderect(ball):
+        
 
 def draw():
     screen.fill("white")
