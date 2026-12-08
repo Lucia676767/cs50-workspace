@@ -8,11 +8,21 @@ alien = Actor('alien')
 ball = Actor('ball')
 
 alien.pos = 400, 300
+ball.vx=BALLSPEED
+ball.vy=BALLSPEED
 
 def move_ball():
-    ball.x += BALLSPEED
-    ball.y += BALLSPEED
-    ball.vx 
+    if ball.x > WIDTH:
+        alien.x = WIDTH
+    if ball.x < 0:
+        alien.x = 0
+    if ball.y > HEIGHT:
+        alien.y = HEIGHT
+    if ball.y < 0:
+        alien.y = 0
+    ball.x += ball.vx
+    ball.y += ball.vy
+
 
 def update():
     move_alien()
