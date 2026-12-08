@@ -14,7 +14,7 @@ ball.vy=BALLSPEED
 
 def move_ball():
     if ball.x > WIDTH:
-        ball.vx = -BALLSPEED -(random)
+        ball.vx = -BALLSPEED #- random.randint(-1,-3)
     if ball.x < 0:
         ball.vx = BALLSPEED
     if ball.y > HEIGHT:
