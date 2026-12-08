@@ -13,13 +13,13 @@ ball.vy=BALLSPEED
 
 def move_ball():
     if ball.x > WIDTH:
-        alien.x = WIDTH
+        ball.vx = -BALLSPEED
     if ball.x < 0:
-        alien.x = 0
+        ball.vx = BALLSPEED
     if ball.y > HEIGHT:
-        alien.y = HEIGHT
+        ball.vy = -BALLSPEED
     if ball.y < 0:
-        alien.y = 0
+        ball.vy = BALLSPEED
     ball.x += ball.vx
     ball.y += ball.vy
 
