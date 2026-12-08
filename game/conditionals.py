@@ -12,6 +12,7 @@ alien.pos = 400, 300
 def move_ball():
     ball.x += BALLSPEED
     ball.y += BALLSPEED
+    ball.vx 
 
 def update():
     move_alien()
