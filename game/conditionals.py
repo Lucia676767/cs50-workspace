@@ -14,13 +14,13 @@ ball.vy=BALLSPEED
 
 def move_ball():
     if ball.x > WIDTH:
-        ball.vx = -BALLSPEED #- random.randint(-1,-3)
+        ball.vx = -BALLSPEED - random.randint(3, 8)
     if ball.x < 0:
-        ball.vx = BALLSPEED
+        ball.vx = BALLSPEED #- random.randint(3, 8)
     if ball.y > HEIGHT:
-        ball.vy = -BALLSPEED
+        ball.vy = -BALLSPEED - random.randint(3, 8)
     if ball.y < 0:
-        ball.vy = BALLSPEED
+        ball.vy = BALLSPEED - random.randint(3, 8)
     ball.x += ball.vx
     ball.y += ball.vy
 
