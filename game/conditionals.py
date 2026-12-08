@@ -23,16 +23,16 @@ def update():
         alien.y +=2
     if alien.x > WIDTH:
     # then...
-        alien.x = WIDTH/2
+        alien.x = WIDTH
     if alien.x < 0:
     # then...
-        alien.x = WIDTH/2
+        alien.x = 0
     if alien.y > HEIGHT:
     # then...
         alien.y = HEIGHT/2
     if alien.y < 0:
     # then...
-        alien.y = HEIGHT/2
+        alien.y = 0
 
 
     # Get started:
