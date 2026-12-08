@@ -28,7 +28,7 @@ def update():
          if keyboard.left:
             alien.x -=2
 
-        # then...
+        # then... 
         # stop_moving
 
 
