@@ -16,11 +16,11 @@ def move_ball():
     if ball.x > WIDTH:
         ball.vx = -BALLSPEED - random.randint(3, 8)
     if ball.x < 0:
-        ball.vx = BALLSPEED #- random.randint(3, 8)
+        ball.vx = BALLSPEED
     if ball.y > HEIGHT:
         ball.vy = -BALLSPEED - random.randint(3, 8)
     if ball.y < 0:
-        ball.vy = BALLSPEED #- random.randint(3, 8)
+        ball.vy = BALLSPEED
     ball.x += ball.vx
     ball.y += ball.vy
 
@@ -30,6 +30,7 @@ def update():
     move_ball()
     if alien.colliderect(ball):
         set_alien_hurt()
+   
 
 def set_alien_hurt():
     alien.image = 'alien_hurt'
