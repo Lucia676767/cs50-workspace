@@ -31,6 +31,14 @@ def update():
         sounds.eep.play()
         alien.image = 'alien_hurt'
 
+def set_alien_hurt():
+    alien.image = 'alien_hurt'
+    sounds.eep.play()
+
+def set_alien_normal():
+    alien.image = 'alien'
+
+
 def draw():
     screen.fill("white")
     alien.draw()
