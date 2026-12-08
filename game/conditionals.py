@@ -4,6 +4,8 @@ WIDTH = 800
 HEIGHT = 600
 SPEED = 8
 alien = Actor('alien')
+ball = Actor('ball')
+
 alien.pos = 400, 300
 
 def update():
@@ -22,7 +24,7 @@ def move_alien():
     if keyboard.up:
         alien.y -= SPEED
     if keyboard.down:
-        alien.y += SPEED 
+        alien.y += SPEED
     if alien.x > WIDTH:
     # then...
         alien.x = WIDTH
