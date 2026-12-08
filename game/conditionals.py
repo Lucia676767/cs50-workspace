@@ -28,12 +28,12 @@ def update():
     move_alien()
     move_ball()
     if alien.colliderect(ball):
-        sounds.eep.play()
-        alien.image = 'alien_hurt'
+        set_alien_hurt()
 
 def set_alien_hurt():
     alien.image = 'alien_hurt'
     sounds.eep.play()
+    clock.schedule_unique(set_alien_normal, 1.0)
 
 def set_alien_normal():
     alien.image = 'alien'
