@@ -3,13 +3,19 @@ import pgzrun
 WIDTH = 800
 HEIGHT = 600
 SPEED = 8
+BALLSPEED = 4
 alien = Actor('alien')
 ball = Actor('ball')
 
 alien.pos = 400, 300
 
+def move_ball():
+    ball.x += BALLSPEED
+    ball.y += BALLSPEED
+
 def update():
     move_alien()
+    move_ball()
 
 def draw():
     screen.fill("white")
