@@ -32,7 +32,7 @@ def update():
         alien.y = HEIGHT/2
     if alien.y < 0:
     # then...
-        alien.y = 
+        alien.y = HEIGHT
 
 
     # Get started:
