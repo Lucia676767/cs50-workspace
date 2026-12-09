@@ -73,5 +73,4 @@ def move_alien():
     # Add controls so the alien can move in all 4 directions
 
 
-
 pgzrun.go()
