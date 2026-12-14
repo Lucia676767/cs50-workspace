@@ -15,7 +15,15 @@ ball.vx=BALLSPEED
 ball.vy=BALLSPEED
 
 
-
+def reset_positions():
+    move_alien()
+    move_ball()
+    if alien.colliderect(ball):
+        set_alien_hurt()
+    if alien.colliderect(ball):
+        ball.x = 0
+        ball.y = 0
+        alien.lives += -1
 
 def move_ball():
     if ball.x > WIDTH:
@@ -36,7 +44,8 @@ def update():
     if alien.colliderect(ball):
         set_alien_hurt()
     if alien.colliderect(ball):
-        alien.lives += -1
+        def reset_positions():
+
 
 def set_alien_hurt():
     alien.image = 'alien_hurt'
