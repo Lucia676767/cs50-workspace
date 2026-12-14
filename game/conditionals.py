@@ -13,6 +13,10 @@ alien.pos = 400, 300
 ball.vx=BALLSPEED
 ball.vy=BALLSPEED
 
+
+def lives():
+    screen.draw.text("3", (1,1), color="black", fontsize=20)
+
 def move_ball():
     if ball.x > WIDTH:
         ball.vx = -BALLSPEED - random.randint(3, 8)
