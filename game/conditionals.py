@@ -56,6 +56,7 @@ def draw():
         screen.fill("pink")
 
 def reset_positions():
+    global state
     move_alien()
     move_ball()
     if alien.colliderect(ball):
@@ -65,6 +66,7 @@ def reset_positions():
         ball.y = 0
         alien.lives += -1
     if  alien.lives == 0 :
+        state = "stop"
         move_ball()
         print("Game over!")
 
