@@ -27,10 +27,10 @@ def reset_positions():
     if  alien.lives == 0 :
         print("Game over!")
 
-     if alien.lives>0:
+
 
 else:
-    
+
 
 
 def move_ball():
@@ -47,12 +47,15 @@ def move_ball():
 
 
 def update():
-    move_alien()
-    move_ball()
-    if alien.colliderect(ball):
-        set_alien_hurt()
-    if alien.colliderect(ball):
-        reset_positions()
+    if alien.lives>0:
+        move_alien()
+        move_ball()
+        if alien.colliderect(ball):
+            set_alien_hurt()
+        if alien.colliderect(ball):
+            reset_positions()
+    else:
+            stop
 
 
 def set_alien_hurt():
