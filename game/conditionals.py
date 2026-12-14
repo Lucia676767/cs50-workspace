@@ -25,6 +25,7 @@ def reset_positions():
         ball.y = 0
         alien.lives += -1
     if  alien.lives == 0 :
+        ballm()
         print("Game over!")
 
 
