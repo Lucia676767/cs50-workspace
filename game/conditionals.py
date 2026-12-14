@@ -60,7 +60,7 @@ def draw():
         ball.draw()
         screen.draw.text(str(alien.lives), (10, 10), color="black")
     elif state == "stop":
-        screen.fill("red")
+        screen.fill("pink")
 
 def reset_positions():
     move_alien()
@@ -72,7 +72,7 @@ def reset_positions():
         ball.y = 0
         alien.lives += -1
     if  alien.lives == 0 :
-        ballm()
+        move_ball()
         print("Game over!")
 
 def move_alien():
