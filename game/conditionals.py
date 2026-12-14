@@ -9,6 +9,9 @@ BALLSPEED = 4
 alien = Actor('alien')
 ball = Actor('ball')
 alien.lives = 3
+state = "playing"
+
+
 
 alien.pos = 400, 300
 ball.vx=BALLSPEED
@@ -70,6 +73,10 @@ def draw():
     alien.draw()
     ball.draw()
     screen.draw.text(str(alien.lives), (10, 10), color="black")
+    if alien.colliderect(ball):
+        lives = -1
+        reset_positions()
+        state = "stop"
 
 def move_alien():
     if keyboard.right:
