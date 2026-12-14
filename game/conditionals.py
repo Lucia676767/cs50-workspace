@@ -5,20 +5,17 @@ WIDTH = 800
 HEIGHT = 600
 SPEED = 8
 BALLSPEED = 4
-LIVES = 3
+
 alien = Actor('alien')
 ball = Actor('ball')
+alien.lives = 3
 
 alien.pos = 400, 300
 ball.vx=BALLSPEED
 ball.vy=BALLSPEED
 
 
-def lives():
-    screen.fill("white")
-    alien.draw()
-    ball.draw()
-    screen.draw.text("3"), (1,1), color="black", fontsize=20)
+
 
 def move_ball():
     if ball.x > WIDTH:
@@ -52,7 +49,7 @@ def draw():
     screen.fill("white")
     alien.draw()
     ball.draw()
-    screen.draw.text(str(alien.x), (10, 10), color="black")
+    screen.draw.text(str(alien.lives), (10, 10), color="black")
 
 def move_alien():
     if keyboard.right:
