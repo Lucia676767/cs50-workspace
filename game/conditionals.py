@@ -75,7 +75,7 @@ def draw():
         ball.draw()
         screen.draw.text(str(alien.lives), (10, 10), color="black")
     elif state == "stop":
-        screen.fill("pink")
+        screen.fill("black")
 
 def move_alien():
     if keyboard.right:
