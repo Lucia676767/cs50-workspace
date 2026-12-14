@@ -8,6 +8,7 @@ BALLSPEED = 4
 
 alien = Actor('alien')
 ball = Actor('ball')
+
 alien.lives = 3
 state = "playing"
 
@@ -16,20 +17,6 @@ state = "playing"
 alien.pos = 400, 300
 ball.vx=BALLSPEED
 ball.vy=BALLSPEED
-
-
-def reset_positions():
-    move_alien()
-    move_ball()
-    if alien.colliderect(ball):
-        set_alien_hurt()
-    if alien.colliderect(ball):
-        ball.x = 0
-        ball.y = 0
-        alien.lives += -1
-    if  alien.lives == 0 :
-        ballm()
-        print("Game over!")
 
 
 
@@ -57,8 +44,6 @@ def update():
             reset_positions()
 
 
-
-
 def set_alien_hurt():
     alien.image = 'alien_hurt'
     sounds.eep.play()
@@ -75,7 +60,20 @@ def draw():
         ball.draw()
         screen.draw.text(str(alien.lives), (10, 10), color="black")
     elif state == "stop":
-        screen.fill("black")
+        screen.fill("red")
+
+def reset_positions():
+    move_alien()
+    move_ball()
+    if alien.colliderect(ball):
+        set_alien_hurt()
+    if alien.colliderect(ball):
+        ball.x = 0
+        ball.y = 0
+        alien.lives += -1
+    if  alien.lives == 0 :
+        ballm()
+        print("Game over!")
 
 def move_alien():
     if keyboard.right:
