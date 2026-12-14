@@ -15,7 +15,10 @@ ball.vy=BALLSPEED
 
 
 def lives():
-    screen.draw.text("3", (1,1), color="black", fontsize=20)
+    screen.fill("white")
+    alien.draw()
+    ball.draw()
+    screen.draw.text("3"), (1,1), color="black", fontsize=20)
 
 def move_ball():
     if ball.x > WIDTH:
