@@ -27,6 +27,12 @@ def reset_positions():
     if  alien.lives == 0 :
         print("Game over!")
 
+     if alien.lives>0:
+
+else:
+    
+
+
 def move_ball():
     if ball.x > WIDTH:
         ball.vx = -BALLSPEED - random.randint(3, 8)
