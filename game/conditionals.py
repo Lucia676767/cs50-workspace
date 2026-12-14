@@ -30,15 +30,18 @@ def move_ball():
     ball.y += ball.vy
 
 def update():
-    if alien.lives>0:
-        if state = "start"
+    if state = "start":
         
+    if state == "playing":
+
         move_alien()
         move_ball()
         if alien.colliderect(ball):
             set_alien_hurt()
         if alien.colliderect(ball):
             reset_positions()
+
+
 
 def set_alien_hurt():
     alien.image = 'alien_hurt'
