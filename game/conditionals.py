@@ -29,9 +29,6 @@ def reset_positions():
 
 
 
-else:
-
-
 
 def move_ball():
     if ball.x > WIDTH:
@@ -55,7 +52,7 @@ def update():
         if alien.colliderect(ball):
             reset_positions()
     else:
-            stop
+
 
 
 def set_alien_hurt():
