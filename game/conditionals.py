@@ -12,13 +12,9 @@ ball = Actor('ball')
 alien.lives = 3
 state = "playing"
 
-
-
 alien.pos = 400, 300
 ball.vx=BALLSPEED
 ball.vy=BALLSPEED
-
-
 
 
 def move_ball():
@@ -33,7 +29,6 @@ def move_ball():
     ball.x += ball.vx
     ball.y += ball.vy
 
-
 def update():
     if alien.lives>0:
         move_alien()
@@ -43,7 +38,6 @@ def update():
         if alien.colliderect(ball):
             reset_positions()
 
-
 def set_alien_hurt():
     alien.image = 'alien_hurt'
     sounds.eep.play()
@@ -51,7 +45,6 @@ def set_alien_hurt():
 
 def set_alien_normal():
     alien.image = 'alien'
-
 
 def draw():
     if state == "playing":
@@ -85,21 +78,13 @@ def move_alien():
     if keyboard.down:
         alien.y += SPEED
     if alien.x > WIDTH:
-    # then...
         alien.x = WIDTH
     if alien.x < 0:
-    # then...
         alien.x = 0
     if alien.y > HEIGHT:
-    # then...
         alien.y = HEIGHT
     if alien.y < 0:
-    # then...
         alien.y = 0
-
-
-    # Get started:
-    # Add controls so the alien can move in all 4 directions
 
 
 pgzrun.go()
