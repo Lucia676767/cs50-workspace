@@ -35,6 +35,8 @@ def update():
     move_ball()
     if alien.colliderect(ball):
         set_alien_hurt()
+    if alien.colliderect(ball):
+        alien.lives = 
 
 def set_alien_hurt():
     alien.image = 'alien_hurt'
