@@ -69,14 +69,13 @@ def set_alien_normal():
 
 
 def draw():
-    screen.fill("white")
-    alien.draw()
-    ball.draw()
-    screen.draw.text(str(alien.lives), (10, 10), color="black")
-    if alien.colliderect(ball):
-        lives = -1
-        reset_positions()
-        state = "stop"
+    if state == "playing":
+        screen.fill("white")
+        alien.draw()
+        ball.draw()
+        screen.draw.text(str(alien.lives), (10, 10), color="black")
+    elif state == "stop":
+        screen.fill("pink")
 
 def move_alien():
     if keyboard.right:
