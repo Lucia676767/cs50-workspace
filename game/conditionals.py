@@ -52,7 +52,7 @@ def update():
             set_alien_hurt()
         if alien.colliderect(ball):
             reset_positions()
-    else:
+
 
 
 
