@@ -44,7 +44,7 @@ def update():
     if alien.colliderect(ball):
         set_alien_hurt()
     if alien.colliderect(ball):
-        
+        reset_positions()
 
 
 def set_alien_hurt():
