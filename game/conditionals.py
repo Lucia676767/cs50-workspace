@@ -56,7 +56,7 @@ def draw():
     if state == "start":
         screen.fill("white")
         screen.draw.text(str("click space to start"), (10, 10), color="black")
-
+        if keyboard.space
     elif state == "playing":
         screen.fill("white")
         alien.draw()
