@@ -54,6 +54,7 @@ def set_alien_normal():
 
 def draw():
     if state == "start":
+        screen.fill("white")
         screen.draw.text(str("click space to start"), (10, 10), color="black")
     elif state == "playing":
         screen.fill("white")
