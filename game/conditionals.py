@@ -58,12 +58,12 @@ def draw():
         screen.draw.text(str("click space to start"), (10, 10), color="black")
         if keyboard_space:
             state == "playing"
-                elif state == "playing":
+            elif state == "playing":
                     screen.fill("white")
                     alien.draw()
                     ball.draw()
                     screen.draw.text(str(alien.lives), (10, 10), color="black")
-                elif state == "Game_Over":
+            elif state == "Game_Over":
                     screen.fill("pink")
 
 
