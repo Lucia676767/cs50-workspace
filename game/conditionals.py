@@ -10,7 +10,7 @@ alien = Actor('alien')
 ball = Actor('ball')
 
 alien.lives = 3
-state = "start"
+game.state = "start"
 ball.pos = 100, 300
 alien.pos = 400, 300
 ball.vx=BALLSPEED
@@ -35,7 +35,7 @@ def update():
         if alien.colliderect(ball):
             set_alien_hurt()
             reset_positions()
-        if state == "start":
+        if state2 == "start":
             if keyboard.space:
                 print(" state = playing")
                 state = "playing"
