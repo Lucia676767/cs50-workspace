@@ -37,7 +37,7 @@ def update():
         if alien.colliderect(ball):
             reset_positions()
         if state == "start":
-            if K_SPACE:
+            if keyboard.space:
                 state == "playing"
         elif state == "playing":
             move_alien()
