@@ -31,8 +31,6 @@ def move_ball():
 
 def update():
         global game_state
-        move_alien()
-        move_ball()
         if alien.colliderect(ball):
             set_alien_hurt()
             reset_positions()
