@@ -72,6 +72,7 @@ def draw():
 
 def reset_positions():
     global state
+    print("Alien Lives = " , alien.lives )
     move_alien()
     move_ball()
     if alien.colliderect(ball):
