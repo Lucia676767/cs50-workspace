@@ -51,8 +51,6 @@ def update():
         elif state == "Game_Over":
             screen.fill("pink")
 
-
-
 def set_alien_hurt():
     alien.image = 'alien_hurt'
     sounds.eep.play()
@@ -65,15 +63,13 @@ def draw():
     if state == "start":
         screen.fill("white")
         screen.draw.text(str("click space to start"), (10, 10), color="black")
-        if keyboard_space:
-            state == "playing"
-            elif state == "playing":
-                    screen.fill("white")
-                    alien.draw()
-                    ball.draw()
-                    screen.draw.text(str(alien.lives), (10, 10), color="black")
-            elif state == "Game_Over":
-                    screen.fill("pink")
+    elif state == "playing":
+        screen.fill("white")
+        alien.draw()
+        ball.draw()
+        screen.draw.text(str(alien.lives), (10, 10), color="black")
+    elif state == "Game_Over":
+        screen.fill("pink")
 
 
 def reset_positions():
