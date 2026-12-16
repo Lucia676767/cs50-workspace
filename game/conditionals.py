@@ -30,17 +30,24 @@ def move_ball():
     ball.y += ball.vy
 
 def update():
-    #if state == "start":
-     #   fill.screem
-      #  screen.draw.text(str("click space to start"), (10, 10), color="black")
-   # if state == "playing":
-    #         screen.fill("pink")
         move_alien()
         move_ball()
         if alien.colliderect(ball):
             set_alien_hurt()
         if alien.colliderect(ball):
             reset_positions()
+        if state == "start":
+                screen.fill("white")
+                screen.draw.text(str("click space to start"), (10, 10), color="black")
+                if keyboard_space:
+                    state == "playing"
+                    elif state == "playing":
+                            screen.fill("white")
+                            alien.draw()
+                            ball.draw()
+                            screen.draw.text(str(alien.lives), (10, 10), color="black")
+                    elif state == "Game_Over":
+                            screen.fill("pink")
 
 
 
