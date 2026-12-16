@@ -38,7 +38,7 @@ def update():
         if state == "start":
             if keyboard.space:
                 print(" state = playing")
-                state == "playing"
+                state = "playing"
         elif state == "playing":
             move_alien()
             move_ball()
