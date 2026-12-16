@@ -42,10 +42,12 @@ def update():
                 if keyboard_space:
                     state == "playing"
                     elif state == "playing":
-                            screen.fill("white")
-                            alien.draw()
-                            ball.draw()
-                            screen.draw.text(str(alien.lives), (10, 10), color="black")
+                        move_alien()
+                        move_ball()
+                        if alien.colliderect(ball):
+                            set_alien_hurt()
+                        if alien.colliderect(ball):
+                            reset_positions()
                     elif state == "Game_Over":
                             screen.fill("pink")
 
