@@ -37,10 +37,8 @@ def update():
         if alien.colliderect(ball):
             reset_positions()
         if state == "start":
-            screen.fill("white")
-            screen.draw.text(str("click space to start"), (10, 10), color="black")
-        if keyboard_space:
-            state == "playing"
+            if keyboard_space:
+                state == "playing"
         elif state == "playing":
             move_alien()
             move_ball()
@@ -48,8 +46,6 @@ def update():
                 set_alien_hurt()
             if alien.colliderect(ball):
                 reset_positions()
-        elif state == "Game_Over":
-            screen.fill("pink")
 
 def set_alien_hurt():
     alien.image = 'alien_hurt'
