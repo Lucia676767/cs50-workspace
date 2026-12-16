@@ -56,14 +56,14 @@ def draw():
     if state == "start":
         screen.fill("white")
         screen.draw.text(str("click space to start"), (10, 10), color="black")
-        if keyboard.space
-    elif state == "playing":
-        screen.fill("white")
-        alien.draw()
-        ball.draw()
-        screen.draw.text(str(alien.lives), (10, 10), color="black")
-    elif state == "Game_Over":
-        screen.fill("pink")
+        if keyboard_space
+            elif state == "playing":
+                screen.fill("white")
+                alien.draw()
+                ball.draw()
+                screen.draw.text(str(alien.lives), (10, 10), color="black")
+            elif state == "Game_Over":
+                screen.fill("pink")
 
 
 def reset_positions():
