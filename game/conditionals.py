@@ -11,7 +11,7 @@ ball = Actor('ball')
 
 alien.lives = 3
 state = "start"
-
+ball.pos = 100, 300
 alien.pos = 400, 300
 ball.vx=BALLSPEED
 ball.vy=BALLSPEED
