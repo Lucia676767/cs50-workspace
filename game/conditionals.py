@@ -37,6 +37,7 @@ def update():
             reset_positions()
         if state == "start":
             if keyboard.space:
+                print(" state = playing")
                 state == "playing"
         elif state == "playing":
             move_alien()
