@@ -76,7 +76,6 @@ def reset_positions():
     move_ball()
     if alien.colliderect(ball):
         set_alien_hurt()
-    if alien.colliderect(ball):
         ball.x = 0
         ball.y = 0
         alien.lives += -1
