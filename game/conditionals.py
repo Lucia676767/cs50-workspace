@@ -30,6 +30,7 @@ def move_ball():
     ball.y += ball.vy
 
 def update():
+        global game_state
         move_alien()
         move_ball()
         if alien.colliderect(ball):
