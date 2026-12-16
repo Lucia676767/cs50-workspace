@@ -10,7 +10,7 @@ alien = Actor('alien')
 ball = Actor('ball')
 
 alien.lives = 3
-game.state = "start"
+game_state = "start"
 ball.pos = 100, 300
 alien.pos = 400, 300
 ball.vx=BALLSPEED
@@ -35,11 +35,11 @@ def update():
         if alien.colliderect(ball):
             set_alien_hurt()
             reset_positions()
-        if state2 == "start":
+        if game_state == "start":
             if keyboard.space:
-                print(" state = playing")
-                state = "playing"
-        elif state == "playing":
+                print(" game_state = playing")
+                game_state = "playing"
+        elif game_state == "playing":
             move_alien()
             move_ball()
             if alien.colliderect(ball):
@@ -58,15 +58,15 @@ def set_alien_normal():
     alien.image = 'alien'
 
 def draw():
-    if state == "start":
+    if game_state == "start":
         screen.fill("white")
         screen.draw.text(str("click space to start"), (10, 10), color="black")
-    elif state == "playing":
+    elif game_state == "playing":
         screen.fill("white")
         alien.draw()
         ball.draw()
         screen.draw.text(str(alien.lives), (10, 10), color="black")
-    elif state == "Game_Over":
+    elif game_state == "Game_Over":
         screen.fill("pink")
 
 
@@ -80,7 +80,7 @@ def reset_positions():
         ball.y = 0
         alien.lives += -1
     if  alien.lives == 0 :
-        state = "Game_Over"
+        game_state = "Game_Over"
         print("Game over!")
 
 def move_alien():
