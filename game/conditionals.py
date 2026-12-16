@@ -47,6 +47,8 @@ def update():
             if alien.colliderect(ball):
                 reset_positions()
 
+
+
 def set_alien_hurt():
     alien.image = 'alien_hurt'
     sounds.eep.play()
