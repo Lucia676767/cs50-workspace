@@ -80,7 +80,6 @@ def reset_positions():
         alien.lives += -1
     if  alien.lives == 0 :
         state = "Game_Over"
-        move_ball()
         print("Game over!")
 
 def move_alien():
