@@ -45,6 +45,9 @@ def update():
                 set_alien_hurt()
             if alien.colliderect(ball):
                 reset_positions()
+        elif game_state == "Game_Over":
+            screen.fill("pink")
+
 
 
 
@@ -67,7 +70,7 @@ def draw():
         screen.draw.text(str(alien.lives), (10, 10), color="black")
     elif game_state == "Game_Over":
         screen.fill("pink")
-        reset_positions()
+
 
 
 def reset_positions():
