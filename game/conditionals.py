@@ -5,7 +5,7 @@ WIDTH = 800
 HEIGHT = 600
 SPEED = 8
 BALLSPEED = 4
-MAX_LIVES= 3
+MAX_LIVES = 3
 
 alien = Actor('alien')
 ball = Actor('ball')
