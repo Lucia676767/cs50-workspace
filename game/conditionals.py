@@ -76,7 +76,7 @@ def draw():
     elif game_state == "Game_Over":
         print("Game over!")
         screen.fill("pink")
-        screen.draw.text(str("Game Over Loser :("), (WIDTH/2, HEIGHT/2), color="black")
+        screen.draw.text(str("Game Over Loser :(\nPress Space to Try Again"), (WIDTH/2, HEIGHT/2), color="black")
 
 
 
