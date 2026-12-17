@@ -36,7 +36,6 @@ def update():
             reset_positions()
         if game_state == "start":
             if keyboard.space:
-                print(" game_state = playing")
                 game_state = "playing"
         elif game_state == "playing":
             move_alien()
@@ -47,6 +46,8 @@ def update():
                 reset_positions()
         elif game_state == "Game_Over":
             screen.fill("pink")
+            if keyboard.space:
+                game_state = "playing"
 
 
 
