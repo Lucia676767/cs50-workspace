@@ -54,7 +54,6 @@ def update():
 def reset_game():
      alien.lives=MAX_LIVES
 
-
 def set_alien_hurt():
     alien.image = 'alien_hurt'
     sounds.eep.play()
@@ -78,8 +77,6 @@ def draw():
         screen.fill("pink")
         screen.draw.text(str("Game Over Loser :(\nPress Space to Try Again"), (WIDTH/2, HEIGHT/2), color="black")
 
-
-
 def reset_positions():
     global game_state
     print("Alien Lives = " , alien.lives )
@@ -90,7 +87,6 @@ def reset_positions():
         alien.lives += -1
     if  alien.lives == 0 :
         game_state = "Game_Over"
-
 
 def move_alien():
     if keyboard.right:
