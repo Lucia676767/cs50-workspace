@@ -75,7 +75,7 @@ def draw():
 
 def reset_positions():
     print("Alien Lives = " , alien.lives )
-    if alien.colliderect(ball) & alien.lives!=0:
+    if alien.colliderect(ball) and alien.lives!=0:
         set_alien_hurt()
         ball.x = 0
         ball.y = 0
