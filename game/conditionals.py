@@ -61,7 +61,6 @@ def set_alien_normal():
 
 def draw():
     global game_state
-    print("in draw")
     if game_state == "start":
         screen.fill("white")
         screen.draw.text(str("click space to start"), (10, 10), color="black")
@@ -71,8 +70,9 @@ def draw():
         ball.draw()
         screen.draw.text(str(alien.lives), (10, 10), color="black")
     elif game_state == "Game_Over":
-        print("in game over case")
+        print("Game over!")
         screen.fill("pink")
+        screen.draw.text(str("Game Over Loser :("), (10, 10), color="black")
 
 
 
@@ -86,7 +86,7 @@ def reset_positions():
         alien.lives += -1
     if  alien.lives == 0 :
         game_state = "Game_Over"
-        print("Game over!")
+
 
 def move_alien():
     if keyboard.right:
