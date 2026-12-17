@@ -13,7 +13,7 @@ ball = Actor('ball')
 alien.lives = MAX_LIVES
 game_state = "start"
 ball.pos = 100, 300
-alien.pos = 400, 300
+alien.pos = WIDTH / 2, HEIGHT / 2
 ball.vx=BALLSPEED
 ball.vy=BALLSPEED
 
