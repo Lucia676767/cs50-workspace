@@ -67,16 +67,16 @@ def draw():
     global game_state
     if game_state == "start":
         screen.fill("white")
-        screen.draw.text(str("click space to start"), (10, 10), color="black")
+        screen.draw.text(str("click space to start"), (WIDTH/2, HEIGHT/2), color="black")
     elif game_state == "playing":
         screen.fill("white")
         alien.draw()
         ball.draw()
-        screen.draw.text(str(alien.lives), (10, 10), color="black")
+        screen.draw.text(str(alien.lives), (10,10), color="black")
     elif game_state == "Game_Over":
         print("Game over!")
         screen.fill("pink")
-        screen.draw.text(str("Game Over Loser :("), (10, 10), color="black")
+        screen.draw.text(str("Game Over Loser :("), (WIDTH/2, HEIGHT/2), color="black")
 
 
 
