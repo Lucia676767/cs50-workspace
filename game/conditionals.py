@@ -5,11 +5,12 @@ WIDTH = 800
 HEIGHT = 600
 SPEED = 8
 BALLSPEED = 4
+MAX_LIVES=3
 
 alien = Actor('alien')
 ball = Actor('ball')
 
-alien.lives = 3
+alien.lives = MAX_LIVES
 game_state = "start"
 ball.pos = 100, 300
 alien.pos = 400, 300
@@ -47,9 +48,11 @@ def update():
         elif game_state == "Game_Over":
             screen.fill("pink")
             if keyboard.space:
+                reset_game()
                 game_state = "playing"
 
-
+def reset_game():
+     alien.lives=MAX_LIVES
 
 
 def set_alien_hurt():
