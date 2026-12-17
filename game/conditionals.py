@@ -60,6 +60,7 @@ def set_alien_normal():
     alien.image = 'alien'
 
 def draw():
+    global game_state
     print("in draw")
     if game_state == "start":
         screen.fill("white")
@@ -76,6 +77,7 @@ def draw():
 
 
 def reset_positions():
+    global game_state
     print("Alien Lives = " , alien.lives )
     if alien.colliderect(ball) and alien.lives!=0:
         set_alien_hurt()
